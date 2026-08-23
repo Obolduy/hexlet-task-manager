@@ -19,5 +19,5 @@ jobs:
       - uses: Obolduy/hexlet-task-manager-infra/review-action@main
         with:
           api-key: ${{ secrets.OPENROUTER_API_KEY }}
-          search-url: http://localhost:8000
+          search-url: http://localhost:8002
           model: anthropic/claude-sonnet-4.5
