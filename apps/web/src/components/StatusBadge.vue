@@ -1,14 +1,9 @@
 <script setup lang="ts">
-import type { TaskStatus } from '../api/types'
+import { TASK_STATUS_LABELS, type TaskStatus } from '../api/types'
 
 const props = defineProps<{ status: TaskStatus }>()
 
-const labels: Record<TaskStatus, string> = {
-  new: 'Новая',
-  in_progress: 'В работе',
-  in_review: 'На проверке',
-  done: 'Готово',
-}
+const labels = TASK_STATUS_LABELS
 </script>
 
 <template>
